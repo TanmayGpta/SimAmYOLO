@@ -1,0 +1,16 @@
+# Ignore the dataset
+datasets/
+cadi_ai/
+
+# Ignore the framework source code
+ultralytics/
+
+# Ignore YOLO cache and runs
+*.cache
+runs/
+!runs/detect/cadi_assignment/baseline_yolov8n5/weights/best.pt
+!runs/detect/cadi_assignment/custom_yolov8n_simam/weights/best.pt
+
+# Ignore Python cache
+__pycache__/
+*.pyc

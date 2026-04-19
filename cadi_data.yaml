@@ -1,0 +1,8 @@
+# cadi_data.yaml
+path: C:/Users/krish/OneDrive/Desktop/DL_Assignment/datasets/cadi_ai
+train: train/images       
+val: val/images           
+test: test/images         
+
+nc: 3
+names: ['abiotic', 'disease', 'insect']
